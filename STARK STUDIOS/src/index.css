@@ -1,0 +1,149 @@
+@import "tailwindcss"
+
+/* --- MEGA FINISHING SESSION: GLOBAL RULES OVERRIDE --- */
+
+/* 1. Custom Neo-Brutalist Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--theme-bg);
+  border-left: var(--border-thick);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--theme-primary);
+  border: 2px solid var(--theme-bg);
+  box-shadow: 4px 4px 0px #000000;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--theme-secondary);
+}
+
+/* 2. Global Selection Highlight Matrix */
+::selection {
+  background-color: var(--theme-accent);
+  color: #000000;
+}
+
+/* 3. Global Dynamic Layout Button Micro-Animations */
+.brutal-btn {
+  transition: transform 0.05s ease, box-shadow 0.05s ease;
+}
+.brutal-btn:active {
+  transform: translate(4px, 4px) !important;
+  box-shadow: 0px 0px 0px #000000 !important;
+}
+
+/* 4. Bento Grid & Experience Timeline Layout Systems */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto auto auto;
+  grid-template-areas:
+    "tech tech focus focus"
+    "tech tech metricA metricB"
+    "status status metricA metricB";
+  gap: 24px;
+  width: 100%;
+}
+
+.timeline-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  box-sizing: border-box;
+}
+
+.timeline-spine {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background-color: var(--theme-text);
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.timeline-row {
+  display: flex;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.timeline-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0 32px;
+  box-sizing: border-box;
+}
+
+.timeline-node-frame {
+  width: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timeline-node {
+  width: 16px;
+  height: 16px;
+  background-color: var(--theme-secondary);
+  border: var(--border-thick);
+  box-shadow: 2px 2px 0px var(--theme-text);
+  transform: rotate(45deg);
+}
+
+/* 5. Responsive Mobile Media Overrides */
+@media (max-width: 900px) {
+  /* Collapse Bento Grid into a single column stack */
+  .bento-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "tech"
+      "focus"
+      "status"
+      "metricA"
+      "metricB";
+  }
+
+  /* Snap Timeline Spine to the left margin on mobile viewports */
+  .timeline-spine {
+    left: 12px;
+    transform: none;
+  }
+  
+  .timeline-row {
+    flex-direction: column;
+    gap: 16px;
+    padding-left: 32px;
+  }
+  
+  .timeline-side {
+    padding: 0;
+    align-items: flex-start !important;
+    text-align: left !important;
+  }
+  
+  .timeline-node-frame {
+    position: absolute;
+    left: 4px;
+    top: 10px;
+    width: auto;
+    z-index: 10;
+  }
+}
+
+/* 6. Brutalist Navbar Link Hover Animations */
+.brutal-link {
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+.brutal-link:hover {
+  color: var(--theme-accent) !important;
+  transform: translateY(-2px);
+}

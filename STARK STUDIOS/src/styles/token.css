@@ -1,0 +1,140 @@
+/* ==========================================================================
+   1. CORE GLOBAL THEME VARIABLES & SYSTEM DEFAULT (CYBERPUNK ACID)
+   ========================================================================== */
+:root {
+  /* --- Structural Layout Geometry --- */
+  --border-thick: 4px solid #000000;
+  --border-thin: 2px solid #000000;
+  --shadow-distance-primary: 6px;
+  --shadow-distance-secondary: 3px;
+  --shadow-primary: var(--shadow-distance-primary) var(--shadow-distance-primary) 0px #000000;
+  --shadow-secondary: var(--shadow-distance-secondary) var(--shadow-distance-secondary) 0px #000000;
+  
+  /* --- Typography Sizing Scale --- */
+  --font-display: 'Space Grotesk', 'Arial Black', sans-serif;
+  --font-body: 'Syne', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Space Mono', Courier, monospace;
+  
+  --text-d1: 4.5rem;   /* Giant Hero Display */
+  --text-h1: 2.5rem;   /* Main Section Headers */
+  --text-h2: 1.75rem;  /* Card Titles & Mid Headers */
+  --text-h3: 1.25rem;  /* Small UI Component Titles */
+  --text-body: 1rem;   /* General copy / Paragraphs */
+  --text-small: 0.85rem;/* Captions, metadata, pill tags */
+  
+  /* --- Animation Systems --- */
+  --transition-fast: 0.1s ease;
+  --transition-smooth: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* --- DEFAULT THEME: CYBERPUNK ACID color values --- */
+  --theme-bg: #F4F4F0;         
+  --theme-card-bg: #FFFFFF;    
+  --theme-text: #000000;       
+  --theme-primary: #ADFF2F;    /* Neon Acid Lime */
+  --theme-secondary: #00E5FF;  /* Electric Cyan */
+  --theme-accent: #FF6B35;     /* Hot Tangerine Orange */
+}
+
+/* ==========================================================================
+   2. ALTERNATIVE THEME DICTIONARIES
+   ========================================================================== */
+
+/* THEME 2: RETRO PULP (Vintage Comic Aesthetic) */
+[data-theme="retro-pulp"] {
+  --theme-bg: #FFF2CC;         
+  --theme-card-bg: #FFFFFF;
+  --theme-text: #111111;
+  --theme-primary: #FFD966;    /* Soft Muted Gold */
+  --theme-secondary: #F44336;  /* Deep Pop-Art Red */
+  --theme-accent: #3F51B5;     /* Classic Inked Blue */
+}
+
+/* THEME 3: TOKYO DARK (Inverted High-Contrast Dark Mode) */
+[data-theme="tokyo-dark"] {
+  --theme-bg: #121214;         
+  --theme-card-bg: #1A1A1E;    
+  --theme-text: #FFFFFF;       
+  --theme-primary: #00FF66;    /* Terminal Phosphor Green */
+  --theme-secondary: #9D4EDD;  /* Synthwave Purple */
+  --theme-accent: #FF0055;     /* Electric Magenta */
+  
+  /* Invert structural lines to absolute white for dark mode execution */
+  --border-thick: 4px solid #FFFFFF;
+  --border-thin: 2px solid #FFFFFF;
+  --shadow-primary: var(--shadow-distance-primary) var(--shadow-distance-primary) 0px #FFFFFF;
+  --shadow-secondary: var(--shadow-distance-secondary) var(--shadow-distance-secondary) 0px #FFFFFF;
+}
+
+/* THEME 4: MONOCHROME STARK (Raw Gallery Vibe) */
+[data-theme="monochrome"] {
+  --theme-bg: #FFFFFF;         
+  --theme-card-bg: #FFFFFF;
+  --theme-text: #000000;
+  --theme-primary: #EAEAEA;    /* Mid-tone Structural Grey */
+  --theme-secondary: #000000;  /* Pure Ink Black */
+  --theme-accent: #888888;     /* Muted Charcoal Accent */
+}
+
+/* ==========================================================================
+   3. BASE DOCUMENT PRESETS
+   ========================================================================== */
+body {
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  font-family: var(--font-body);
+  margin: 0;
+  padding: 0;
+  transition: background-color var(--transition-smooth), color var(--transition-smooth);
+}
+
+h1, h2, h3, .display-text {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* ==========================================================================
+   4. NEO-BRUTALIST TACTILE INTERACTION UTILITIES
+   ========================================================================== */
+
+/* Reusable structural box utility */
+.brutal-card {
+  background-color: var(--theme-card-bg);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-primary);
+  padding: 24px;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+/* Physics-based interactive button class */
+.brutal-btn {
+  display: inline-block;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #000000; /* Standard high contrast black button text text labels */
+  background-color: var(--theme-primary);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-primary);
+  padding: 12px 24px;
+  transform: translate(0, 0);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+/* Dark mode button text adaptation wrapper */
+[data-theme="tokyo-dark"] .brutal-btn {
+  color: #FFFFFF; /* Shifts button labels to white to match inverted structures */
+}
+
+/* Click mechanical displacement physics */
+.brutal-btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-secondary);
+}
+
+.brutal-btn:active {
+  transform: translate(var(--shadow-distance-primary), var(--shadow-distance-primary));
+  box-shadow: 0px 0px 0px transparent;
+}
