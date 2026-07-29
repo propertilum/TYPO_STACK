@@ -35,7 +35,7 @@ const ProjectCard = ({ project, onOpenModal }) => {
               onOpenModal(project);
             }}
           >
-            INSPECT_CASE_STUDY 🔍
+            View Case Study 🔍
           </button>
         </div>
       </div>

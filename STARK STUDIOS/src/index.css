@@ -147,3 +147,26 @@
   color: var(--theme-accent) !important;
   transform: translateY(-2px);
 }
+
+/* 7. Navbar Mobile Hamburger Visibility Systems */
+.nav-desktop-links {
+  display: flex !important;
+}
+.nav-desktop-theme {
+  display: flex !important;
+}
+.nav-mobile-menu-btn {
+  display: none !important;
+}
+
+@media (max-width: 850px) {
+  .nav-desktop-links {
+    display: none !important;
+  }
+  .nav-desktop-theme {
+    display: none !important;
+  }
+  .nav-mobile-menu-btn {
+    display: flex !important;
+  }
+}

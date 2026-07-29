@@ -33,7 +33,7 @@ const ProjectModal = ({ project, onClose }) => {
           <div style={styles.headerLeft}>
             <span style={styles.dot}></span>
             <span style={styles.dot}></span>
-            <span style={styles.windowTitle}>SYS_INSPECT // CASE_STUDY_{project.id}</span>
+            <span style={styles.windowTitle}>Project Case Study // Details</span>
           </div>
           <button style={styles.closeBtnIcon} onClick={onClose}>[X]</button>
         </div>
@@ -44,16 +44,16 @@ const ProjectModal = ({ project, onClose }) => {
           <div style={styles.modalHero}>
             <div style={styles.categoryBadgeRow}>
               <span style={styles.categoryBadge}>{project.category}</span>
-              <span style={styles.statusBadge}>STATUS: DEPLOYED</span>
+              <span style={styles.statusBadge}>STATUS: COMPLETED</span>
             </div>
             <h2 style={styles.modalTitle}>{project.title}</h2>
-            <p style={styles.descriptionText}>{project.description || "Production-grade digital artifact engineered with high performance and rigid spatial layout geometry."}</p>
+            <p style={styles.descriptionText}>{project.description || "Interactive web project designed and built to perform across multiple viewports."}</p>
           </div>
 
           {/* Interactive Graphic Preview (Chunky Window) */}
           <div style={styles.previewContainer}>
             <div style={styles.previewHeader}>
-              <span style={styles.previewHeaderLabel}>LIVE_PREVIEW_sandbox.exe</span>
+              <span style={styles.previewHeaderLabel}>Interactive Preview Window</span>
             </div>
             <div style={styles.previewWrapper}>
               {project.renderPreview()}
@@ -63,39 +63,39 @@ const ProjectModal = ({ project, onClose }) => {
           {/* Deep Case Analysis Split Grid */}
           <div style={styles.detailsGrid}>
             <div style={styles.detailsCell}>
-              <div style={styles.cellHeader}>[01 // TECHNICAL_CHALLENGE]</div>
+              <div style={styles.cellHeader}>[01 // THE CHALLENGE]</div>
               <p style={styles.cellText}>
-                {project.problem || "Designing modular component systems that prevent styling drift and maintain persistent mechanical displacement feedback under rapid viewport size changes."}
+                {project.problem || "Enforcing clean layout boundaries, responsive column adjustments, and bulletproof user interactions across all browser versions."}
               </p>
             </div>
 
             <div style={styles.detailsCell}>
-              <div style={styles.cellHeader}>[02 // ENGINEERED_SOLUTION]</div>
+              <div style={styles.cellHeader}>[02 // THE SOLUTION]</div>
               <p style={styles.cellText}>
-                {project.solution || "Leveraging CSS variable matrices integrated directly with React state bindings to achieve lightning-fast render physics and absolute layout containment."}
+                {project.solution || "Formulating clean, reusable CSS utility mappings combined with modular state hooks to keep performance metrics high."}
               </p>
             </div>
           </div>
 
           {/* System Telemetry Logs */}
           <div style={styles.telemetryBox}>
-            <div style={styles.telemetryHeader}>SYSTEM_TELEMETRY // LOG_STREAM</div>
+            <div style={styles.telemetryHeader}>PROJECT SPECIFICATIONS</div>
             <div style={styles.telemetryContent}>
-              <div style={styles.logLine}>&gt; INIT: Mounting detailed case view node [{project.id}]... SUCCESS</div>
-              <div style={styles.logLine}>&gt; CORE_STACK: {project.tech.join(', ')}</div>
-              <div style={styles.logLine}>&gt; METRIC_LOG: {project.metrics || "LATENCY: 12ms | RENDER_DEPTH: 3 | ERROR_RATE: 0.00%"}</div>
-              <div style={styles.logLine}>&gt; COMPILATION: Target asset bundle is fully optimized.</div>
+              <div style={styles.logLine}>&gt; STATUS: Project is fully optimized and deployed.</div>
+              <div style={styles.logLine}>&gt; TOOLKIT: {project.tech.join(', ')}</div>
+              <div style={styles.logLine}>&gt; SPEED: Fast load times with minimal core bundle weight.</div>
+              <div style={styles.logLine}>&gt; STRUCTURE: Clean, semantic, responsive front-end system.</div>
             </div>
           </div>
         </div>
 
         {/* Footer Actions Panel */}
         <div style={styles.footerActions}>
-          <button className="brutal-btn" style={styles.launchBtn} onClick={() => alert(`Launching compiler module for: ${project.title}`)}>
-            LAUNCH_LIVE_INTERFACE ↗
+          <button className="brutal-btn" style={styles.launchBtn} onClick={() => alert(`Redirecting to live page for: ${project.title}`)}>
+            Visit Live Project ↗
           </button>
           <button className="brutal-btn" style={styles.closeBtn} onClick={onClose}>
-            CLOSE_INSPECTOR [X]
+            Close Case Study [X]
           </button>
         </div>
       </div>

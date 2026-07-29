@@ -5,7 +5,7 @@ const Playground = () => {
     {
       id: 1,
       type: 'window',
-      title: 'TERMINAL.EXE',
+      title: 'Interactive Box',
       x: 30,
       y: 40,
       w: 240,
@@ -15,9 +15,9 @@ const Playground = () => {
       rotate: -2,
       content: () => (
         <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', padding: '8px', pointerEvents: 'none' }}>
-          <div>&gt; SYSTEM STATE: ACTIVE</div>
-          <div>&gt; PLOTTER ENGINE: STABLE</div>
-          <div style={{ color: '#fff' }}>&gt; DRAG [↻] TO ROTATE ELEMENT</div>
+          <div>&gt; Interactive Sandbox</div>
+          <div>&gt; Drag me around!</div>
+          <div style={{ color: '#fff' }}>&gt; Use [↻] to spin me!</div>
         </div>
       )
     },
@@ -193,8 +193,8 @@ const Playground = () => {
   return (
     <section id="sticker-sandbox" style={styles.playgroundSection}>
       <div style={styles.headerBlock}>
-        <h2 style={styles.sectionTitle}>PLAYGROUND // Sticker Sandbox</h2>
-        <p style={styles.sectionSubtitle}>Type a custom message below to create a sticker. Drag them around and use the [↻] handle to spin them!</p>
+        <h2 style={styles.sectionTitle}>STICKER PLAYGROUND // Interactive Board</h2>
+        <p style={styles.sectionSubtitle}>Type a custom message below to create a sticker. Drag them around and use the [↻] handle to rotate them!</p>
       </div>
 
       <form onSubmit={handleCreateSticker} style={styles.generatorBar}>
@@ -277,7 +277,7 @@ const Playground = () => {
           </div>
         ))}
 
-        <div style={styles.canvasWatermark}>[ INTERACTIVE SANDBOX BOARD ]</div>
+        <div style={styles.canvasWatermark}>[ STICKER BOARD ]</div>
       </div>
     </section>
   );

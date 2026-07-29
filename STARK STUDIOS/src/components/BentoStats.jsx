@@ -4,8 +4,8 @@ const BentoStats = () => {
   return (
     <section id="core-metrics" style={styles.bentoSection}>
       <div style={styles.headerBlock}>
-        <h2 style={styles.sectionTitle}>STATS // Quick Overview</h2>
-        <p style={styles.sectionSubtitle}>A quick snapshot of my development skills, experience, and system metrics.</p>
+        <h2 style={styles.sectionTitle}>OVERVIEW // Skills & Experience</h2>
+        <p style={styles.sectionSubtitle}>A clean snapshot of my technical toolkit, career milestones, and design experience.</p>
       </div>
 
       {/* THE BENTO GRID MATRIX MAPPING */}
@@ -13,7 +13,7 @@ const BentoStats = () => {
         
         {/* CELL 1: CORE TECH STACK (LARGE TARGET CELL) */}
         <div className="brutal-card" style={{ ...styles.gridCell, gridArea: 'tech' }}>
-          <div style={styles.cellHeader}>[MY TOOLKIT / TECH STACK]</div>
+          <div style={styles.cellHeader}>[MY TOOLKIT]</div>
           <div style={styles.techWrapper}>
             {['MONGODB', 'EXPRESS.JS', 'REACT', 'NODE.JS', 'TYPESCRIPT', 'CSS_TOKENS', 'GRAPHICS', 'TYPOGRAPHY'].map((tech) => (
               <span key={tech} style={styles.bentoBadge}>
@@ -25,10 +25,10 @@ const BentoStats = () => {
 
         {/* CELL 2: LOCAL RUNTIME STATUS (TALL SPEC CELL) */}
         <div className="brutal-card" style={{ ...styles.gridCell, gridArea: 'status', backgroundColor: 'var(--theme-text)', color: 'var(--theme-bg)' }}>
-          <div style={{ ...styles.cellHeader, color: 'var(--theme-bg)' }}>[RELIABILITY]</div>
+          <div style={{ ...styles.cellHeader, color: 'var(--theme-bg)' }}>[CODE QUALITY]</div>
           <div style={styles.runtimeContent}>
             <div style={styles.massiveStat}>99.9%</div>
-            <p style={styles.monoTextSmall}>SYSTEM UPTIME AND CODE STABILITY MAINTAINED ACROSS ALL SHIPPED PROJECTS.</p>
+            <p style={styles.monoTextSmall}>CLEAN DESIGN AND HIGH PERFORMANCE ACROSS ALL SHIPPED WEB APPLICATIONS.</p>
           </div>
         </div>
 
@@ -42,8 +42,8 @@ const BentoStats = () => {
         <div className="brutal-card" style={{ ...styles.gridCell, gridArea: 'metricA', backgroundColor: 'var(--theme-primary)', color: '#000000' }}>
           <div style={{ ...styles.cellHeader, color: '#000000' }}>[PROJECTS SHIPPED]</div>
           <div style={styles.statRow}>
-            <span style={styles.statNumber}>42+</span>
-            <span style={styles.statLabel}>WEB PRODUCTS</span>
+            <span style={styles.statNumber}>15+</span>
+            <span style={styles.statLabel}>SHIPPED SITES</span>
           </div>
         </div>
 
@@ -51,8 +51,8 @@ const BentoStats = () => {
         <div className="brutal-card" style={{ ...styles.gridCell, gridArea: 'metricB', backgroundColor: 'var(--theme-accent)', color: '#000000' }}>
           <div style={{ ...styles.cellHeader, color: '#000000' }}>[EXPERIENCE]</div>
           <div style={styles.statRow}>
-            <span style={styles.statNumber}>04+</span>
-            <span style={styles.statLabel}>YEARS CODING</span>
+            <span style={styles.statNumber}>3+</span>
+            <span style={styles.statLabel}>YEARS ACTIVE</span>
           </div>
         </div>
 

@@ -31,7 +31,7 @@ const Footer = () => {
 
         {/* Quick Links Column */}
         <div style={styles.linksBlock}>
-          <span style={styles.blockTitle}>[NAVIGATE]</span>
+          <span style={styles.blockTitle}>[QUICK LINKS]</span>
           <div style={styles.linksGrid}>
             <a href="#showcase-grid" onClick={(e) => scrollToSection(e, 'showcase-grid')} style={styles.footerLink}>WORK</a>
             <a href="#services" onClick={(e) => scrollToSection(e, 'services')} style={styles.footerLink}>SERVICES</a>
@@ -43,7 +43,7 @@ const Footer = () => {
 
         {/* Social Channels column */}
         <div style={styles.socialsBlock}>
-          <span style={styles.blockTitle}>[CONNECT]</span>
+          <span style={styles.blockTitle}>[FOLLOW ME]</span>
           <div style={styles.socialsList}>
             {socialLinks.map((social) => (
               <a
@@ -72,7 +72,7 @@ const Footer = () => {
         </div>
         <div style={styles.bottomRight}>
           <span style={styles.pulseDot}></span>
-          <span style={styles.statusLabel}>STATUS // SYSTEMS OPERATIONAL</span>
+          <span style={styles.statusLabel}>STATUS // AVAILABLE FOR WORK</span>
         </div>
       </div>
     </footer>

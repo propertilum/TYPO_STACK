@@ -73,7 +73,7 @@ const Contact = () => {
             and collaborative web development design ventures.
           </p>
           <div style={styles.terminalStatus}>
-            <span style={styles.pulseDot}></span> STATUS: ONLINE & READY
+            <span style={styles.pulseDot}></span> STATUS: AVAILABLE FOR WORK
           </div>
         </div>
 
