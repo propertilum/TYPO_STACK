@@ -6,10 +6,10 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const themesList = [
-    { id: 'cyberpunk', name: 'ACID', color: '#ADFF2F' },
-    { id: 'retro-pulp', name: 'PULP', color: '#FFD966' },
-    { id: 'tokyo-dark', name: 'TOKYO', color: '#00FF66' },
-    { id: 'monochrome', name: 'MONO', color: '#EAEAEA' }
+    { id: 'cyberpunk', name: 'ACID', color: '#ADFF2F', textColor: '#000000' },
+    { id: 'retro-pulp', name: 'PULP', color: '#FFD966', textColor: '#000000' },
+    { id: 'tokyo-dark', name: 'TOKYO', color: '#00FF66', textColor: '#000000' },
+    { id: 'monochrome', name: 'MONO', color: '#EAEAEA', textColor: '#000000' }
   ];
 
   const scrollToSection = (e, id) => {
@@ -62,6 +62,7 @@ const Navbar = () => {
               style={{
                 ...styles.themeBtn,
                 backgroundColor: item.color,
+                color: item.textColor,
                 borderWidth: theme === item.id ? '4px' : '2px',
                 padding: '4px 12px',
                 fontSize: '0.75rem'
