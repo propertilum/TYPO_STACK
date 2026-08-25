@@ -1,5 +1,6 @@
 import React from 'react';
 import { ThemeProvider } from './context/ThemeContext';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Marquee from './components/Marquee';
@@ -29,6 +30,7 @@ function App() {
         </main>
 
         <Footer />
+        <SpeedInsights />
       </div>
     </ThemeProvider>
   );
