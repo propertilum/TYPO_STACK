@@ -1,0 +1,50 @@
+# Vercel Speed Insights Installation
+
+## Summary
+Successfully installed and configured Vercel Speed Insights for this React + Vite project following the official Vercel documentation.
+
+## Changes Made
+
+### 1. Package Installation
+- **Installed**: `@vercel/speed-insights` version 2.0.0
+- **Method**: Used npm (the project's package manager)
+- **Files Updated**: 
+  - `package.json` - Added `@vercel/speed-insights` to dependencies
+  - `package-lock.json` - Updated with new package and its dependencies
+
+### 2. Component Integration
+- **File Modified**: `src/App.jsx`
+- **Changes**:
+  - Added import: `import { SpeedInsights } from '@vercel/speed-insights/react';`
+  - Added `<SpeedInsights />` component inside the `ThemeProvider` at the root level of the application
+  
+### 3. Implementation Details
+- **Framework Detected**: React 19.2.7 with Vite 8.1.1
+- **Integration Method**: Used the React-specific package (`@vercel/speed-insights/react`) as per official documentation
+- **Component Placement**: Added at the root level within the ThemeProvider to ensure Speed Insights tracks all pages and interactions
+
+## Verification Steps Completed
+
+✅ **Build Test**: Successfully ran `npm run build` - project builds without errors
+✅ **Linter Check**: Ran `npm run lint` - no new errors introduced (existing linting issues in codebase are unrelated to this change)
+✅ **Dependencies**: package-lock.json properly updated with all new dependencies
+
+## Notes
+
+- The SpeedInsights component is placed within the ThemeProvider wrapper to ensure it has access to the full app context
+- The component will automatically collect and send performance metrics once the application is deployed to Vercel
+- No additional configuration is needed - Speed Insights will work automatically when deployed
+- To view metrics, the project owner needs to enable Speed Insights in the Vercel dashboard for this project
+
+## Next Steps
+
+After deployment to Vercel:
+1. Navigate to the project in the Vercel dashboard
+2. Enable Speed Insights from the sidebar
+3. Performance metrics will be available after users visit the deployed site
+
+## References
+
+- Official documentation used: https://vercel.com/docs/speed-insights/quickstart
+- Package version installed: @vercel/speed-insights@2.0.0
+- Integration type: React (using @vercel/speed-insights/react)
